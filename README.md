@@ -1,5 +1,7 @@
 # 🎨 Excalidraw
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/zeekay/zos-excalidraw&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/zeekay/zos-excalidraw&ref=main&action=edit)
+
 Virtual whiteboard for sketching hand-drawn diagrams
 
 ## Category
